@@ -26,14 +26,11 @@ Each frame runs a five-pass OpenGL 3.3 Core pipeline:
 
 ---
 
-## Installation & Usage
+## Usage
 
 Requires Python 3.10+ and an OpenGL 3.3+ compatible GPU.
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
 pip install -r requirements.txt
-
 python blueprint.py "model_path"
 
