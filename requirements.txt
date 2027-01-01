@@ -1,0 +1,4 @@
+numpy>=1.26.0
+pygame-ce>=2.5.0
+moderngl>=5.10.0
+trimesh>=4.4.0
